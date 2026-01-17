@@ -6,6 +6,7 @@ R&D-focused hardware developer passionate about building reliable, real-world em
 ---
 
 ## 👨‍💻 About Me
+- 📚 Currently learning **RTOS (FreeRTOS)**, **Embedded Linux**, **STM32**, and **ESP-IDF** for advanced embedded system development
 - 🔌 Working extensively with **ESP32, ESP8266, Arduino, and Raspberry Pi**
 - 🧠 Strong interest in **Embedded Firmware, IoT Systems, and Rapid Prototyping**
 - 🛠️ Experienced in **custom PCB design, sensor integration, and 3D-printed enclosures**
