@@ -34,9 +34,10 @@ R&D-focused hardware developer passionate about building reliable, real-world em
 ![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
 
 ### PCB & Hardware
+![EasyEDA](https://img.shields.io/badge/EasyEDA-blue?style=for-the-badge)
+![Fusion360](https://img.shields.io/badge/Fusion360-orange?style=for-the-badge)
 ![Altium](https://img.shields.io/badge/Altium-orange?style=for-the-badge)
 ![EAGLE](https://img.shields.io/badge/EAGLE-red?style=for-the-badge)
-![Fusion360](https://img.shields.io/badge/Fusion360-orange?style=for-the-badge)
 
 ### Protocols
 ![SPI](https://img.shields.io/badge/SPI-gray?style=for-the-badge)
