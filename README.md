@@ -29,64 +29,35 @@ More hardware and robotics work: [PingZ](https://github.com/BeamCruzer/PingZ) ·
 
 ### 💻 Programming
 
-![Embedded C](https://img.shields.io/badge/Embedded%20C-235789?style=for-the-badge)  
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)  
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Embedded C](https://img.shields.io/badge/Embedded%20C-235789?style=for-the-badge) ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 
 ### ⚡ Embedded platforms
 
-![ESP32](https://img.shields.io/badge/ESP32-D7352A?style=for-the-badge&logo=espressif&logoColor=white)  
-![ESP32-S3](https://img.shields.io/badge/ESP32--S3-C0392B?style=for-the-badge&logo=espressif&logoColor=white)  
-![ESP8266](https://img.shields.io/badge/ESP8266-E74C3C?style=for-the-badge&logo=espressif&logoColor=white)  
-![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)  
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
+![ESP32](https://img.shields.io/badge/ESP32-D7352A?style=for-the-badge&logo=espressif&logoColor=white) ![ESP32-S3](https://img.shields.io/badge/ESP32--S3-C0392B?style=for-the-badge&logo=espressif&logoColor=white) ![ESP8266](https://img.shields.io/badge/ESP8266-E74C3C?style=for-the-badge&logo=espressif&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white)
 
 ### 🧠 Frameworks & RTOS
 
-![ESP-IDF](https://img.shields.io/badge/ESP--IDF-C84437?style=for-the-badge&logo=espressif&logoColor=white)  
-![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2F6E9A?style=for-the-badge)  
-![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
+![ESP-IDF](https://img.shields.io/badge/ESP--IDF-C84437?style=for-the-badge&logo=espressif&logoColor=white) ![FreeRTOS](https://img.shields.io/badge/FreeRTOS-2F6E9A?style=for-the-badge) ![Arduino IDE](https://img.shields.io/badge/Arduino%20IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 ### 🔌 Interfaces & protocols
 
-![SPI](https://img.shields.io/badge/SPI-395B9A?style=for-the-badge)  
-![I2C](https://img.shields.io/badge/I2C-5976BA?style=for-the-badge)  
-![UART](https://img.shields.io/badge/UART-5366A8?style=for-the-badge)  
-![CAN](https://img.shields.io/badge/CAN-51618D?style=for-the-badge)  
-![BLE](https://img.shields.io/badge/BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white)  
-![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge)  
-![HTTP](https://img.shields.io/badge/HTTP-1685A3?style=for-the-badge)
+![SPI](https://img.shields.io/badge/SPI-395B9A?style=for-the-badge) ![I2C](https://img.shields.io/badge/I2C-5976BA?style=for-the-badge) ![UART](https://img.shields.io/badge/UART-5366A8?style=for-the-badge) ![CAN](https://img.shields.io/badge/CAN-51618D?style=for-the-badge) ![BLE](https://img.shields.io/badge/BLE-0082FC?style=for-the-badge&logo=bluetooth&logoColor=white) ![MQTT](https://img.shields.io/badge/MQTT-660066?style=for-the-badge) ![HTTP](https://img.shields.io/badge/HTTP-1685A3?style=for-the-badge)
 
 ### 🧩 PCB & circuit design
 
-![EasyEDA](https://img.shields.io/badge/EasyEDA-1767B2?style=for-the-badge)  
-![Altium Designer](https://img.shields.io/badge/Altium%20Designer-B88929?style=for-the-badge)  
-![EAGLE](https://img.shields.io/badge/EAGLE-D66B30?style=for-the-badge)  
-![Analog Circuits](https://img.shields.io/badge/Analog%20Circuits-8B5EAA?style=for-the-badge)  
-![Digital Circuits](https://img.shields.io/badge/Digital%20Circuits-6B4EA2?style=for-the-badge)  
-![DC-DC Converters](https://img.shields.io/badge/DC--DC%20Converters-B65E8B?style=for-the-badge)
+![EasyEDA](https://img.shields.io/badge/EasyEDA-1767B2?style=for-the-badge) ![Altium Designer](https://img.shields.io/badge/Altium%20Designer-B88929?style=for-the-badge) ![EAGLE](https://img.shields.io/badge/EAGLE-D66B30?style=for-the-badge) ![Analog Circuits](https://img.shields.io/badge/Analog%20Circuits-8B5EAA?style=for-the-badge) ![Digital Circuits](https://img.shields.io/badge/Digital%20Circuits-6B4EA2?style=for-the-badge) ![DC-DC Converters](https://img.shields.io/badge/DC--DC%20Converters-B65E8B?style=for-the-badge)
 
 ### 🧪 Hardware testing
 
-![SMD Soldering](https://img.shields.io/badge/SMD%20Soldering-A45773?style=for-the-badge)  
-![SMD Desoldering](https://img.shields.io/badge/SMD%20Desoldering-B64D76?style=for-the-badge)  
-![Oscilloscope](https://img.shields.io/badge/Oscilloscope-8E5BAF?style=for-the-badge)  
-![Multimeter](https://img.shields.io/badge/Multimeter-9764AA?style=for-the-badge)  
-![Troubleshooting](https://img.shields.io/badge/Troubleshooting-76539E?style=for-the-badge)
+![SMD Soldering](https://img.shields.io/badge/SMD%20Soldering-A45773?style=for-the-badge) ![SMD Desoldering](https://img.shields.io/badge/SMD%20Desoldering-B64D76?style=for-the-badge) ![Oscilloscope](https://img.shields.io/badge/Oscilloscope-8E5BAF?style=for-the-badge) ![Multimeter](https://img.shields.io/badge/Multimeter-9764AA?style=for-the-badge) ![Troubleshooting](https://img.shields.io/badge/Troubleshooting-76539E?style=for-the-badge)
 
 ### 📐 CAD & 3D printing
 
-![Autodesk Fusion](https://img.shields.io/badge/Autodesk%20Fusion-E37C30?style=for-the-badge&logo=autodesk&logoColor=white)  
-![Ultimaker Cura](https://img.shields.io/badge/Ultimaker%20Cura-F28C28?style=for-the-badge)  
-![Anycubic Slicer Next](https://img.shields.io/badge/Anycubic%20Slicer%20Next-E89A24?style=for-the-badge)  
-![3D Printing](https://img.shields.io/badge/3D%20Printing-C96036?style=for-the-badge)  
-![Enclosure Design](https://img.shields.io/badge/Enclosure%20Design-D87B4C?style=for-the-badge)
+![Autodesk Fusion](https://img.shields.io/badge/Autodesk%20Fusion-E37C30?style=for-the-badge&logo=autodesk&logoColor=white) ![Ultimaker Cura](https://img.shields.io/badge/Ultimaker%20Cura-F28C28?style=for-the-badge) ![Anycubic Slicer Next](https://img.shields.io/badge/Anycubic%20Slicer%20Next-E89A24?style=for-the-badge) ![3D Printing](https://img.shields.io/badge/3D%20Printing-C96036?style=for-the-badge) ![Enclosure Design](https://img.shields.io/badge/Enclosure%20Design-D87B4C?style=for-the-badge)
 
 ### 🌐 IoT
 
-![Device Connectivity](https://img.shields.io/badge/Device%20Connectivity-128C82?style=for-the-badge)  
-![Cloud Integration](https://img.shields.io/badge/Cloud%20Integration-0E9C87?style=for-the-badge)  
-![Remote Monitoring](https://img.shields.io/badge/Remote%20Monitoring-14968C?style=for-the-badge)
+![Device Connectivity](https://img.shields.io/badge/Device%20Connectivity-128C82?style=for-the-badge) ![Cloud Integration](https://img.shields.io/badge/Cloud%20Integration-0E9C87?style=for-the-badge) ![Remote Monitoring](https://img.shields.io/badge/Remote%20Monitoring-14968C?style=for-the-badge)
 
 ---
 
@@ -109,7 +80,7 @@ More hardware and robotics work: [PingZ](https://github.com/BeamCruzer/PingZ) ·
 **23 Jun 2025 – 30 Sep 2025**
 
 - Led R&D for the **[40-point X40 VR haptic vest](https://github.com/BeamCruzer/x40-Hapic-Vest)** using ESP32 BLE and PCA9685 motor control for Meta Quest 2 VR feedback.
-- Implemented a **three-camera dartboard tracking system** on a 3D printed frame with cameras at 120° offsets, enabling real-time scoring with **99% accuracy** using AutoDarts.
+- Implemented a **three-camera dartboard tracking system** on a 3D printed frame with cameras at 120° offsets, enabling real-time scoring with AutoDarts; the resume reports **99% accuracy**.
 
 ### 🎟️ Electronics Engineer Intern · BAMIGOS VR LLP, Phase I
 **6 Feb 2025 – 20 Mar 2025**
