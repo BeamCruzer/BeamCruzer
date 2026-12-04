@@ -1,90 +1,47 @@
-# Hi, I'm Spandan 👋
+# Spandan Choudhury
 
-Embedded Systems & IoT Engineer | Electronics & Communication Engineering @ USICT  
-R&D-focused hardware developer passionate about building reliable, real-world embedded systems.
+**Embedded Systems | Hardware R&D | PCB Design**  
+Electronics and Communication Engineering student at USICT, GGSIPU · New Delhi, India
 
----
+I design and prototype electronic systems across PCB hardware, embedded firmware, power, sensing and enclosures. My recent work spans ESP32 robotics boards, VR haptics, high-speed PCB layout, audio hardware and connected devices.
 
-## 👨‍💻 About Me
-- 📚 Currently learning **RTOS (FreeRTOS)**, **Embedded Linux**, **STM32**, and **ESP-IDF** for advanced embedded system development
-- 🔌 Working extensively with **ESP32, ESP8266, Arduino, and Raspberry Pi**
-- 🧠 Strong interest in **Embedded Firmware, IoT Systems, and Rapid Prototyping**
-- 🛠️ Experienced in **custom PCB design, sensor integration, and 3D-printed enclosures**
-- 🚀 I enjoy turning ideas into deployable hardware products through experimentation and testing
+## Selected projects
 
----
+| Project | What it covers |
+| --- | --- |
+| [InventIQ](https://github.com/BeamCruzer/InventIQ) | ESP32-S3 STEM robotics board with motor drive, IR and touch sensing, IMU, 5×5 ARGB matrix, Li-ion power and an Arduino library. |
+| [X40 Haptic Vest](https://github.com/BeamCruzer/x40-Hapic-Vest) | 40-point VR vest with ESP32 BLE, PCA9685 motor control, custom PCBs, printed housings and modified firmware. |
+| [High-Speed RJ45 LAN Coupler](https://github.com/BeamCruzer/High-Speed-RJ45-LAN-Coupler) | Four-layer passive Ethernet coupler targeting 100 Ω differential routing, with design files and impedance notes. |
+| [25×25 ARGB Pixel Art Display](https://github.com/BeamCruzer/25x25-ARGB-Pixel-Art-Display) | 625-pixel strip-built matrix with WLED, motion activation and a modular 3D printed diffuser and enclosure. |
+| [Smart Gate Lock System](https://github.com/BeamCruzer/Smart-Gate-Lock-System) | ESP8266 retrofit for an existing wired gate controller, with Blynk remote access and a local LoRa handheld transmitter. |
+| [Self-Balancing Car](https://github.com/BeamCruzer/Self-Balancing-Car) | Two-wheel MPU6050 robot with feedback-based motor control and PID tuning. |
 
-## 🌐 Connect with Me
-- 🔗 LinkedIn: https://linkedin.com/in/spandan2501
-- 📧 Email: spandan2501@gmail.com
+Also see [PingZ](https://github.com/BeamCruzer/PingZ), an ESP32 educational robotics controller with OLED, audio, microphone, touch and servo interfaces, and the [Gesture Control Car](https://github.com/BeamCruzer/Gesture-Control-Car) using an MPU6050 glove and ESP-NOW.
 
----
+## Experience
 
-## 🛠️ Tech Stack
+- **InkOcean · Electronics & PCB Design Intern** (Jul 2026–present): NE5532 audio distribution and PT2399 karaoke circuits, CS8685H Class-D amplifier hardware, and an ESP32-S2/TDA7439 audio control system.
+- **StepSTEM · Electronics R&D Intern** (Apr–Oct 2026): Designed the PingZ ESP32 and InventIQ ESP32-S3 robotics PCBs, including power management, sensors, actuators and teaching interfaces.
+- **BAMIGOS VR LLP · Electronics Engineer Intern** (Feb–Mar and Jun–Sep 2025): Custom arcade and ticket-redemption electronics, a 40-point VR haptic vest, and a three-camera dartboard tracking system.
+- **Delhi Metro Rail Corporation · Industrial Trainee** (Jun–Jul 2023): ESP8266/A7672 telemetry prototype, SMPS troubleshooting and SMD repair of LED display boards.
 
-### Embedded & IoT
-![ESP32](https://img.shields.io/badge/ESP32-black?style=for-the-badge)
-![ESP8266](https://img.shields.io/badge/ESP8266-black?style=for-the-badge)
-![Arduino](https://img.shields.io/badge/Arduino-blue?style=for-the-badge&logo=arduino)
-![Raspberry Pi](https://img.shields.io/badge/Raspberry%20Pi-darkred?style=for-the-badge&logo=raspberrypi)
+## Technical focus
 
-### Programming
-![C](https://img.shields.io/badge/C-blue?style=for-the-badge)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-yellow?style=for-the-badge&logo=python)
+| Area | Tools and technologies |
+| --- | --- |
+| Firmware | Embedded C, C++, Python; Arduino IDE, ESP-IDF, FreeRTOS |
+| Platforms | ESP32, ESP32-S3, ESP8266, Arduino, Raspberry Pi |
+| Interfaces | SPI, I²C, UART, CAN, BLE, MQTT, HTTP |
+| Hardware | EasyEDA, Altium Designer, EAGLE; analog/digital circuits, DC-DC power and PCB layout |
+| Prototyping | Oscilloscope and multimeter debugging, SMD rework, Autodesk Fusion and 3D printing |
 
-### PCB & Hardware
-![EasyEDA](https://img.shields.io/badge/EasyEDA-blue?style=for-the-badge)
-![Fusion360](https://img.shields.io/badge/Fusion360-orange?style=for-the-badge)
-![Altium](https://img.shields.io/badge/Altium-orange?style=for-the-badge)
-![EAGLE](https://img.shields.io/badge/EAGLE-red?style=for-the-badge)
+## Education and recognition
 
-### Protocols
-![SPI](https://img.shields.io/badge/SPI-gray?style=for-the-badge)
-![I2C](https://img.shields.io/badge/I2C-gray?style=for-the-badge)
-![UART](https://img.shields.io/badge/UART-gray?style=for-the-badge)
-![CAN](https://img.shields.io/badge/CAN-gray?style=for-the-badge)
+- **B.Tech (Lateral Entry), Electronics and Communication Engineering**, USICT, GGSIPU (2024–2027) · CGPA 9.1 through Semester 6
+- **Diploma in Electronics and Communication**, DSEU Pusa Campus (2021–2024) · CGPA 9.55
+- **NPTEL Embedded System Design using ARM**, IIT Kharagpur · Elite Gold, 96%, Top 1%
+- AIR 1 in DTU LEET 2024 and AIR 2 in IPU LEET 2024
 
----
+## Contact
 
-## 🚀 Featured Projects
-
-### 🎨 ARGB Pixel Art Display (25×25)
-High-density WS2812B LED matrix display with custom 3D-printed enclosure and WLED firmware for pixel-art visuals.
-
-### 🔒 IoT & LoRa-Based Smart Gate Lock
-Dual-mode access control system combining LoRa communication for local unlocking and IoT cloud connectivity for remote access.
-
-### 🤖 Self-Balancing Robot
-Two-wheeled self-balancing robot using Arduino and MPU6050, stabilized with a PID control algorithm.
-
-### 🏠 IoT Home Automation System
-ESP8266-based home automation system using Blynk with OTA firmware updates, PIR-based automation, offline IR control, and real-time mobile/web dashboard control.
-
----
-
-## 🏭 Experience
-
-**Electronics Engineer Intern – BAMIGOS**  
-- Designed custom ESP32-based PCBs and firmware for arcade machines  
-- Developed ARGB lighting systems and ticket redemption controllers  
-- Led R&D for a VR haptic vest with 40 independent feedback points  
-
-**Industrial Trainee – Delhi Metro Rail Corporation (DMRC)**  
-- Built IoT telemetry systems using ESP8266 and GSM modules  
-- Performed SMPS diagnostics and SMD soldering on metro display boards  
-
----
-
-## 🏆 Achievements
-- 🥇 AIR 1 – DTU LEET 2024  
-- 🥈 AIR 2 – IPU LEET 2024  
-
----
-
-## 📌 Interests
-Embedded Systems • Hardware R&D • PC/Console Gaming • Music • Cooking
-
----
-
-⭐ If you like my work, feel free to explore my repositories and connect with me!
+[LinkedIn](https://www.linkedin.com/in/spandan2501/) · [Email](mailto:spandan2501@gmail.com) · [All repositories](https://github.com/BeamCruzer?tab=repositories)
